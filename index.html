@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông Tin</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            padding: 40px 20px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid #e1e8ed;
+        }
+        
+        .header {
+            background: #4a5568;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:last-child {
+            border-bottom: none;
+        }
+        
+        td {
+            padding: 18px 25px;
+            font-size: 15px;
+        }
+        
+        td:first-child {
+            font-weight: 600;
+            color: #555;
+            background-color: #f8f9fa;
+            width: 40%;
+        }
+        
+        td:last-child {
+            color: #333;
+        }
+        
+        .highlight {
+            color: #2d3748;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                margin: 0 10px;
+            }
+            
+            td {
+                padding: 15px 20px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Thông Tin Chi Tiết</h1>
+        </div>
+        <table>
+            <tr>
+                <td>Layout</td>
+                <td class="highlight">Kệ số 01</td>
+            </tr>
+            <tr>
+                <td>Tên hàng</td>
+                <td>Sữa tươi 1 lít</td>
+            </tr>
+            <tr>
+                <td>HSD quy định</td>
+                <td>6 tháng</td>
+            </tr>
+            <tr>
+                <td>Quy định mở bao bì</td>
+                <td>Không xuất lẻ</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
